@@ -62,3 +62,4 @@ Set the key and scale first, every single time, and save them as a preset for ea
 Waves Tune is a product of Waves Audio Ltd. This page is an independent write-up and is not affiliated with or endorsed by Waves. Version behaviour may differ between releases.
 
 <!-- m:6f664c1b3a -->
+
